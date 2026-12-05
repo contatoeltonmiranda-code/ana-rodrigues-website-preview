@@ -29,11 +29,27 @@
       });
     });
     t.querySelectorAll('.tst__nav button').forEach(function(b){
-      b.addEventListener('click',function(){var w=(cards.find(function(k){return !k.hidden})||cards[0]).offsetWidth+18;track.scrollBy({left:(b.dataset.d==='1'?1:-1)*w,behavior:'smooth'})});
+      b.addEventListener('click',function(){var w=(cards.find(function(k){return !k.hidden})||cards[0]).offsetWidth+20;track.scrollBy({left:(b.dataset.d==='1'?1:-1)*w,behavior:'smooth'})});
     });
     var dlg=document.getElementById('zoom'),zi=document.createElement('img');dlg.appendChild(zi);
     cards.forEach(function(k){k.addEventListener('click',function(){var i=k.querySelector('img');zi.src=i.src;zi.alt=i.alt;dlg.showModal()})});
     dlg.querySelector('button').addEventListener('click',function(){dlg.close()});
     dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
   }
+})();
+
+// reveal no scroll (.rv) - IntersectionObserver + varredura rAF (PowerLogos/Sandro): nada fica preso invisivel
+(function(){
+  var alvos=[].slice.call(document.querySelectorAll('.rv'));
+  function mostra(el){el.classList.add('is-in')}
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduz||!('IntersectionObserver' in window)){alvos.forEach(mostra);return}
+  var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){mostra(en.target);io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  alvos.forEach(function(el){io.observe(el)});
+  var pend=false;
+  function varre(){pend=false;var lim=innerHeight*0.94,resta=0;
+    alvos.forEach(function(el){if(el.classList.contains('is-in'))return;if(el.getBoundingClientRect().top<lim){mostra(el);io.unobserve(el)}else resta++});
+    if(!resta){removeEventListener('scroll',agenda);removeEventListener('resize',agenda)}}
+  function agenda(){if(!pend){pend=true;requestAnimationFrame(varre)}}
+  addEventListener('scroll',agenda,{passive:true});addEventListener('resize',agenda);agenda();
 })();
