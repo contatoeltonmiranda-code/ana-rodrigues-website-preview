@@ -453,7 +453,7 @@ html.js .rv.is-in{opacity:1;transform:none}
    ===================================================================== */
 /* 1. H1 da Home em duas vozes: a 1a parte grande (max. 4 linhas), a continuacao da MESMA frase em italico menor */
 .h1-duo__a{display:block;font-size:clamp(1.85rem,1.2rem + 2.2vw,3.3rem);line-height:1.07}
-.h1-duo__b{display:block;margin:.55em 0 0 clamp(1.4rem,8%,5.5rem);font:italic 500 clamp(1.6rem,1.15rem + 1.2vw,2.35rem)/1.12 "Cormorant Garamond",Georgia,serif;color:var(--terra-deep);letter-spacing:0}
+.h1-duo__b{display:block;margin:.55em 0 0;font:italic 500 clamp(1.6rem,1.15rem + 1.2vw,2.35rem)/1.12 "Cormorant Garamond",Georgia,serif;color:var(--terra-deep);letter-spacing:0}
 
 /* 3 e 11. Topo das paginas: recorte -ph com a cabeca perto do topo, ancorado ao topo */
 .phead__ph.is-top img{object-position:50% 0}
