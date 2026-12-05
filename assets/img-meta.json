@@ -337,5 +337,75 @@
 "logo": [
 353,
 284
+],
+"ana-hero-ph": [
+820,
+820,
+16
+],
+"ana-hero-ph-xl": [
+1500,
+1500,
+49
+],
+"ana-sobre-hero-ph": [
+820,
+820,
+24
+],
+"ana-sobre-hero-ph-xl": [
+1500,
+1500,
+63
+],
+"ana-ajuda-hero-ph": [
+820,
+820,
+21
+],
+"ana-ajuda-hero-ph-xl": [
+1500,
+1500,
+59
+],
+"ana-consulta-online-ph": [
+820,
+820,
+25
+],
+"ana-consulta-online-ph-xl": [
+1500,
+1500,
+68
+],
+"ana-ia-hero-ph": [
+820,
+820,
+23
+],
+"ana-ia-hero-ph-xl": [
+1500,
+1500,
+48
+],
+"ana-contacto-ph": [
+820,
+820,
+23
+],
+"ana-contacto-ph-xl": [
+1500,
+1500,
+50
+],
+"ana-ia-apoio": [
+1000,
+1220,
+33
+],
+"ana-rs-apoio": [
+1000,
+1220,
+38
 ]
 }

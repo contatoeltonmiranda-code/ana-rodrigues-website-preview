@@ -53,3 +53,25 @@
   function agenda(){if(!pend){pend=true;requestAnimationFrame(varre)}}
   addEventListener('scroll',agenda,{passive:true});addEventListener('resize',agenda);agenda();
 })();
+
+// v3 - "Ler mais" do comparador: abre/fecha no proprio sitio (o texto completo ja esta no HTML)
+(function(){
+  document.querySelectorAll('.more').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.parentElement,aberto=c.classList.toggle('is-clip')===false;
+      b.setAttribute('aria-expanded',aberto);b.textContent=aberto?'Ler menos':'Ler mais';
+    });
+  });
+})();
+
+// v3 - parallax leve das galerias (data-par = fator; usa a propriedade translate, nao conflitua com o reveal)
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-par]'));
+  if(!els.length||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
+  var pend=false;
+  function upd(){pend=false;var h=innerHeight;
+    els.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;
+      var off=(r.top+r.height/2)-h/2;el.style.setProperty('--py',(off*parseFloat(el.dataset.par)).toFixed(1)+'px')});}
+  function ag(){if(!pend){pend=true;requestAnimationFrame(upd)}}
+  addEventListener('scroll',ag,{passive:true});addEventListener('resize',ag);ag();
+})();
