@@ -1,0 +1,420 @@
+{
+"ana-hero": [
+1100,
+1375,
+28
+],
+"ana-sobre-home": [
+1000,
+1249,
+30
+],
+"ana-sobre-hero": [
+1000,
+1250,
+32
+],
+"ana-historia": [
+900,
+1199,
+35
+],
+"ana-missao": [
+900,
+1199,
+34
+],
+"ana-formacao": [
+900,
+1199,
+28
+],
+"ana-ajuda-hero": [
+1000,
+1249,
+34
+],
+"ana-consulta-online": [
+1000,
+1249,
+33
+],
+"ana-contactos": [
+1000,
+1250,
+52
+],
+"ana-ia-hero": [
+1000,
+1250,
+37
+],
+"ana-ia-prato": [
+900,
+1125,
+28
+],
+"ana-ia-maracuja": [
+900,
+1125,
+22
+],
+"ana-ia-colheres": [
+800,
+1000,
+12
+],
+"stock-ia-bebe": [
+557,
+811,
+33
+],
+"stock-ia-blw": [
+606,
+810,
+24
+],
+"stock-ia-mae-bebe": [
+800,
+801,
+30
+],
+"stock-ia-autonoma": [
+607,
+801,
+10
+],
+"stock-np-fruta": [
+602,
+795,
+16
+],
+"stock-np-preparar": [
+643,
+795,
+54
+],
+"stock-np-cozinhar": [
+537,
+805,
+34
+],
+"stock-rs-recusa": [
+1100,
+619,
+19
+],
+"stock-rs-seletiva": [
+1100,
+730,
+40
+],
+"stock-rs-nao-come": [
+1100,
+742,
+39
+],
+"stock-rs-garfo": [
+1100,
+742,
+42
+],
+"stock-creche-couve": [
+632,
+801,
+40
+],
+"ana-hero-xl": [
+1500,
+1744,
+54
+],
+"ana-sobre-hero-xl": [
+1500,
+1744,
+61
+],
+"ana-ajuda-hero-xl": [
+1500,
+1743,
+69
+],
+"ana-consulta-online-xl": [
+1500,
+1744,
+69
+],
+"ana-contactos-xl": [
+1500,
+1744,
+143
+],
+"ana-ia-hero-xl": [
+1500,
+1744,
+59
+],
+"creche-01": [
+900,
+1522,
+56
+],
+"creche-02": [
+900,
+1124,
+153
+],
+"creche-03": [
+900,
+1125,
+61
+],
+"creche-04": [
+900,
+1125,
+52
+],
+"creche-05": [
+900,
+1125,
+34
+],
+"creche-06": [
+900,
+1125,
+95
+],
+"creche-07": [
+900,
+1124,
+105
+],
+"creche-08": [
+900,
+1124,
+81
+],
+"creche-09": [
+900,
+1125,
+37
+],
+"creche-10": [
+900,
+1125,
+32
+],
+"creche-11": [
+900,
+1125,
+30
+],
+"creche-12": [
+900,
+1125,
+65
+],
+"creche-13": [
+900,
+1125,
+71
+],
+"creche-01-xl": [
+976,
+1134,
+50
+],
+"testemunhos/cr-01": [
+900,
+1008,
+99
+],
+"testemunhos/cr-02": [
+900,
+552,
+46
+],
+"testemunhos/cr-03": [
+900,
+893,
+93
+],
+"testemunhos/ia-01": [
+900,
+959,
+87
+],
+"testemunhos/ia-02": [
+900,
+634,
+49
+],
+"testemunhos/ia-03": [
+784,
+1326,
+93
+],
+"testemunhos/ia-04": [
+823,
+1177,
+106
+],
+"testemunhos/ia-05": [
+744,
+569,
+37
+],
+"testemunhos/ia-06": [
+900,
+489,
+32
+],
+"testemunhos/ia-07": [
+900,
+618,
+72
+],
+"testemunhos/ia-08": [
+900,
+444,
+44
+],
+"testemunhos/ia-09": [
+863,
+1098,
+115
+],
+"testemunhos/ia-10": [
+834,
+449,
+36
+],
+"testemunhos/ia-11": [
+900,
+594,
+67
+],
+"testemunhos/ia-12": [
+728,
+1446,
+160
+],
+"testemunhos/rs-01": [
+900,
+728,
+75
+],
+"testemunhos/rs-02": [
+900,
+959,
+99
+],
+"testemunhos/rs-03": [
+900,
+552,
+42
+],
+"testemunhos/rs-04": [
+900,
+555,
+33
+],
+"testemunhos/rs-05": [
+900,
+276,
+25
+],
+"testemunhos/rs-06": [
+811,
+237,
+19
+],
+"testemunhos/rs-07": [
+858,
+363,
+30
+],
+"logo": [
+353,
+284
+],
+"ana-hero-ph": [
+820,
+820,
+16
+],
+"ana-hero-ph-xl": [
+1500,
+1500,
+49
+],
+"ana-sobre-hero-ph": [
+820,
+820,
+24
+],
+"ana-sobre-hero-ph-xl": [
+1500,
+1500,
+63
+],
+"ana-ajuda-hero-ph": [
+820,
+820,
+21
+],
+"ana-ajuda-hero-ph-xl": [
+1500,
+1500,
+59
+],
+"ana-consulta-online-ph": [
+820,
+820,
+25
+],
+"ana-consulta-online-ph-xl": [
+1500,
+1500,
+68
+],
+"ana-ia-hero-ph": [
+820,
+820,
+23
+],
+"ana-ia-hero-ph-xl": [
+1500,
+1500,
+48
+],
+"ana-contacto-ph": [
+820,
+820,
+23
+],
+"ana-contacto-ph-xl": [
+1500,
+1500,
+50
+],
+"ana-ia-apoio": [
+1000,
+1220,
+33
+],
+"ana-rs-apoio": [
+1000,
+1220,
+38
+],
+"logo-branco": [
+353,
+289
+],
+"ana-ia-prato-xl": [
+1500,
+1875,
+51
+]
+}

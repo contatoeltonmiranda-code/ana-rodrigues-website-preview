@@ -259,7 +259,7 @@ html{scrollbar-color:#cfcdb9 var(--paper)}
 
 /* ---------- comparador (subgrid: tabela no desktop, cartoes no mobile) ---------- */
 /* v4 (pedidos 29 e 41): sem a linha "Consultas individuais" -> titulo + 3 linhas + botao */
-.cmp{display:grid;grid-template-columns:150px repeat(4,1fr);grid-template-rows:auto repeat(4,auto);column-gap:14px;margin-top:clamp(30px,4vw,52px)}
+.cmp{display:grid;grid-template-columns:150px repeat(var(--n,4),1fr);grid-template-rows:auto repeat(4,auto);column-gap:14px;margin-top:clamp(30px,4vw,52px)}
 .cmp__labels,.cmp__col{display:grid;grid-row:1 / span 5;grid-template-rows:subgrid}
 .cmp__labels>div{padding:18px 4px;font:700 .8rem/1.35 var(--f-b);letter-spacing:.04em;text-transform:uppercase;color:var(--olive-text);border-top:1px solid var(--line-strong)}
 .cmp__labels>div:first-child{border-top:0}
