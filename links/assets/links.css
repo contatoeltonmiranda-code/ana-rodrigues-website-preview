@@ -141,6 +141,8 @@ svg{display:block}
 .place a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font:600 .78rem/1.2 var(--f-b);font-variant-numeric:tabular-nums;white-space:nowrap}
 .place .tels{column-gap:10px}
 .place a:hover{text-decoration:underline}
+/* nota ANACOM (custo da chamada) junto dos telefones, pequena para o bloco continuar compacto */
+.place__fine{position:relative;margin:0 0 10px;padding-top:8px;border-top:1px solid rgba(46,50,32,.16);font-size:.72rem;line-height:1.45;color:var(--ink)}
 
 /* ---------- rodape ---------- */
 .ftr{margin-top:48px;color:#dedccb}
